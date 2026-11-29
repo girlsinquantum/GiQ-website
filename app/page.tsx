@@ -4,6 +4,7 @@ import { WhatWeDo, StatsStrip} from '@/components/Utilities/HomeSections';
 import SocialHub from '@/components/Utilities/SocialMedia';
 import Link from 'next/link';
 import Partners from '@/components/Utilities/Partners';
+import QsysAnnouncement from '@/components/Utilities/QsysAnnouncement';
 import Image from "next/image";
 
 export default function Home() {
@@ -73,6 +74,7 @@ export default function Home() {
         </div>
       </section>
 
+      <QsysAnnouncement />
       <WhatWeDo />
       <StatsStrip />
       <WorldImpact />
