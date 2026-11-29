@@ -1,7 +1,8 @@
 import { ArrowUpRight, CalendarDays, Gift, Globe2, Clock } from "lucide-react";
 
 const GIQ_APPLICATION_URL = "https://uwaterloo.ca/institute-for-quantum-computing/form/qsys-2027-application-girls-in-q";
-const IQC_QSYS_URL = "https://uwaterloo.ca/institute-for-quantum-computing/outreach/qsys";
+const HIGH_SCHOOLER_COMMUNITY_URL = "https://chat.whatsapp.com/F8TqqVMdNwx50UhjNPLZ71";
+const IQC_QSYS_URL ="https://uwaterloo.ca/institute-for-quantum-computing/outreach/qsys";
 
 const DETAILS = [
   { icon: CalendarDays, label: "Dates", value: "August 3 – 12, 2027 (online)" },
@@ -52,7 +53,15 @@ export default function QsysAnnouncement() {
               <li className="flex gap-4">
                 <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-giq-main font-bold text-white">1</span>
                 <p className="text-sm leading-relaxed text-gray-700">
-                  <strong className="text-giq-text">Join the GiQ High Schooler Community.</strong> You must be an
+                  <a
+                    href={HIGH_SCHOOLER_COMMUNITY_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-bold text-giq-dark underline decoration-giq-main underline-offset-2 hover:text-giq-deep"
+                  >
+                    Join the GiQ High Schooler Community.
+                  </a>{" "}
+                  You must be an
                   active GiQ member to be eligible for this reserved pathway. If you haven&apos;t joined yet, please
                   do so first!
                 </p>
