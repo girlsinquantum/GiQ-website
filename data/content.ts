@@ -48,7 +48,8 @@ export const teamMembers = [
   },
   {
     name: "Vyahriti Vootla",
-    role: "Research Lead",
+    role: "Head of Research",
+    country: "USA",
     image: "/team/Vyahriti.jpg",
     bio: "Leads research and community initiatives at Girls in Quantum. Connects students with opportunities in our community, including through the High Schooler community for students beginning their journey into quantum computing."
   }
