@@ -42,12 +42,14 @@ export const teamMembers = [
   },
   {
     name: "Zachary Pederson",
+    linkedin: "https://www.linkedin.com/in/zacharypederson",
     role: "Head of Community Engagement",
     image: "/team/Zachary.jpg",
     bio: "Leads community engagement at Girls in Quantum, connecting students, mentors and partners across our global community, including the GiQ High Schooler Community for students exploring quantum computing and advanced STEM research."
   },
   {
     name: "Vyahriti Vootla",
+    linkedin: "https://www.linkedin.com/in/vyahriti-vootla-5b134b374",
     role: "Head of Research",
     country: "USA",
     image: "/team/Vyahriti.jpg",
@@ -82,13 +84,13 @@ export const advisoryBoard = [
   {
     name: "Prof. Jingbo Wang",
     role: "Professor of Physics @ University of Western Australia",
-    desc: "Australian quantum physicist working in quantum simulation, quantum algorithms and quantum information science. She founded and directs UWA's Research Centre for Quantum Information, Simulation and Algorithms (QUISA), directs the UWA-Pawsey Educational Quantum Computing Centre, and was Head of Physics at UWA from 2017 to 2023.",
+    desc: "Australian quantum physicist working in quantum simulation, quantum algorithms and quantum information science. She is the founder and director of UWA's Research Centre for Quantum Information, Simulation and Algorithm, director of the UWA-Pawsey Educational Quantum Computing Centre and co-director of Quantum Girls, a government-funded initiative encouraging girls and young women into quantum computing. She was Head of Physics at UWA from 2017 to 2023.",
     image: "/advisors/jingbo.jpg"
   },
   {
     name: "Lirandë Pira",
-    role: "Alice Postdoctoral Fellow @ CQT, National University of Singapore",
-    desc: "Researcher in quantum computing and machine learning at the Centre for Quantum Technologies, National University of Singapore, and recipient of an inaugural Alice Postdoctoral Fellowship. Lirandë's research explores how quantum machines will learn, spanning quantum machine learning, learning theory and quantum algorithms."
+    role: "Researcher @ CQT, National University of Singapore",
+    desc: "Researcher specialising in quantum computing and machine learning at the Centre for Quantum Technologies (CQT), National University of Singapore."
   },
   {
     name: "Simon Richard Goorney",
@@ -129,7 +131,7 @@ export const advisoryBoard = [
   {
     name: "Sanskriti Deva",
     role: "Quantum Engineer @ IBM Quantum",
-    desc: "Quantum engineer at IBM Quantum and STEM educator. She studied electrical and computer engineering at NC State, interned at IBM Quantum's Yorktown Heights research lab, and co-authored IBM's Relay-BP decoder for qLDPC error-correction codes. She has taught quantum computing to thousands of students, including as a teaching assistant for IBM and The Coding School's introductory course.",
+    desc: "Works at IBM Quantum, after interning on the business side of IBM Quantum's research facility in Yorktown Heights, helping translate quantum technology into commercial applications. A Computer Engineering graduate of NC State, she helped found Women in ECE and the Quantum Computing Club there, and has been a teaching assistant for IBM and The Coding School's Introduction to Quantum Computing course. Inside Quantum Technology profiled her as a quantum engineer and the youngest elected UN representative.",
     image: "/advisors/sanskriti.jpg"
   },
   {
@@ -247,7 +249,7 @@ export const advisoryBoard = [
   {
     name: "Muhammad Hamza Waseem",
     role: "Research Scientist @ Quantinuum",
-    desc: "Senior Research Fellow at the Global Centre for Advanced Studies with expertise in quantum foundations, optics, and education. A strong advocate for science communication, he develops innovative approaches to teaching quantum mechanics and leads public engagement initiatives internationally.",
+    desc: "Research Scientist at Quantinuum working on quantum natural language processing and on quantum physics education and outreach. He completed his DPhil in physics at the University of Oxford, teaches mathematics and physics at Oxford, helped organise the Lahore Science Mela and received the 2021 Diana Award.",
     image: "/advisors/hamza.jpg"
   }
 ];
