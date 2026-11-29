@@ -45,6 +45,12 @@ export const teamMembers = [
     role: "Head of Community Engagement",
     image: "/team/Zachary.jpg",
     bio: "Leads community engagement at Girls in Quantum, connecting students, mentors and partners across our global community, including the GiQ High Schooler Community for students exploring quantum computing and advanced STEM research."
+  },
+  {
+    name: "Vyahriti Vootla",
+    role: "Research Lead",
+    image: "/team/Vyahriti.jpg",
+    bio: "Leads research and community initiatives at Girls in Quantum. Connects students with opportunities in our community, including through the High Schooler community for students beginning their journey into quantum computing."
   }
 ];
 
